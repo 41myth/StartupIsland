@@ -1,0 +1,33 @@
+# Local settings and detection history
+settings.ini
+last-login.txt
+check.txt
+installed.txt
+login.txt
+
+# Build products and distribution packages
+*.exe
+*.obj
+*.o
+*.res
+*.pdb
+*.ilk
+*.lib
+*.exp
+*.zip
+.zig-cache/
+zig-cache/
+zig-out/
+build/
+dist/
+
+# Editor, system and local environment files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
+.env
+.env.*
